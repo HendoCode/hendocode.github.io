@@ -1,0 +1,48 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Privacy Policy - HendoCode" description="Privacy policy for the private sign-in used by the CDP card game." section="Privacy">
+  <header class="page-header">
+    <div class="eyebrow">Last updated December 5, 2026</div>
+    <h1>Privacy Policy</h1>
+  </header>
+
+  <p>This policy covers the sign-in for CDP, a card game I run for a small group of friends. I'm Stephen Henderson, and I operate it myself.</p>
+
+  <h2>What is collected</h2>
+  <ul>
+    <li>Your name and email address, from Google or as you enter them when you sign up with a passkey.</li>
+    <li>Your Google account ID, if you sign in with Google. Your Google password is never shared with the sign-in service.</li>
+    <li>Your passkey's public key, credential ID and label, if you use a passkey. The private key and any fingerprint or face data stay with you.</li>
+    <li>An account ID created for you, and a record of sign-in and account events, including time and IP address.</li>
+    <li>Cookies needed to keep you signed in. They are not used for advertising or tracking.</li>
+  </ul>
+
+  <h2>Why</h2>
+  <p>To create your account, sign you in, let the game recognize you as the same player, and keep the service secure. Your information is not used for anything else.</p>
+
+  <h2>Where it is stored</h2>
+  <p>Account data is stored on a server I host at home. An encrypted backup is copied each night to Microsoft Azure storage. Connections to the sign-in service pass through Cloudflare, and Google handles its own part of a Google sign-in under <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+  <h2>Selling and sharing</h2>
+  <p>I don't sell your information, and I don't share it with anyone for their own use. The providers named above only carry or store it so the service can run. I would disclose it if the law required me to.</p>
+
+  <h2>How long it is kept</h2>
+  <ul>
+    <li>Account data is kept until the account is deleted.</li>
+    <li>Sign-in and account event records are kept for 30 days.</li>
+    <li>Backups are deleted after 30 days, so a deleted account can remain in a backup for up to that long.</li>
+  </ul>
+
+  <h2>Deleting your account</h2>
+  <p>You can delete your account from its account settings page, or ask me to delete it. You can also remove the app's access from your <a href="https://myaccount.google.com/connections">Google account</a>, which does not by itself delete the account here.</p>
+
+  <h2>This website</h2>
+  <p>hendocode.com has no analytics or advertising. It is hosted on GitHub Pages and loads fonts from Google, and pages with diagrams load a script from jsDelivr, so those providers receive ordinary request data such as your IP address. Your light or dark theme choice is saved in your browser.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted here with a new date. For questions or deletion requests, <a href="https://github.com/HendoCode/hendocode.github.io/issues">open an issue on GitHub</a>. Issues are public, so don't include your email address or other personal details.</p>
+
+  <p>See also the <a href="/terms/">terms of use</a>.</p>
+</Layout>
